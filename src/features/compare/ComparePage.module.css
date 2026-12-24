@@ -1,0 +1,91 @@
+.picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+  align-items: flex-end;
+  padding: var(--sp-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--card);
+  margin-bottom: var(--sp-5);
+}
+
+.pickerField {
+  flex: 1 1 220px;
+  min-width: 180px;
+}
+
+.tableWrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--card);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 640px;
+}
+
+.table th,
+.table td {
+  padding: var(--sp-3) var(--sp-4);
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  font-size: var(--fs-sm);
+}
+
+.table th {
+  font-weight: 700;
+  color: var(--text-muted);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.table tr:last-child th,
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.rowLabel {
+  width: 220px;
+  font-weight: 650;
+  color: var(--text-muted);
+}
+
+.modelHead {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.modelName {
+  font-size: var(--fs-md);
+  font-weight: 750;
+  color: var(--text);
+}
+
+.modelName a {
+  color: var(--text);
+}
+
+.modelName a:hover {
+  color: var(--accent-soft);
+}
+
+.vendor {
+  font-size: var(--fs-xs);
+  color: var(--text-faint);
+}
+
+.cellLink {
+  color: var(--accent-soft);
+}
+
+.note {
+  margin-top: var(--sp-4);
+  font-size: var(--fs-sm);
+  color: var(--text-faint);
+  max-width: 80ch;
+}

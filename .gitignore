@@ -1,0 +1,25 @@
+﻿node_modules
+dist
+dist-ssr
+*.log
+npm-debug.log*
+
+# env / secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# build & cache
+.tmp
+.vercel
+.vite
+*.tsbuildinfo
+node_modules/.tmp
+
+# editor / os
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea
